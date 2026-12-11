@@ -1,0 +1,19 @@
+scan-radius: 24
+update-interval-ticks: 20
+
+cauldron:
+  enabled: true
+  offset-y: 1.25
+  format: "<gold>⏳ Варка: <yellow>{time}"
+
+brewing-stand:
+  enabled: true
+  offset-y: 1.35
+  format: "<aqua>⚗️ Дистилляция: <white>{runs} цикл(ов)"
+  empty-format: "<gray>⚗️ Ожидает дистилляции"
+
+barrel:
+  enabled: true
+  offset-y: 1.45
+  format: "<light_purple>🍷 {drink} <gray>| <green>Выдержка: <white>{age}"
+  multi-format: "<light_purple>🍷 Напитков: <white>{count} шт. <gray>| <green>Выдержка: <white>{age}"
