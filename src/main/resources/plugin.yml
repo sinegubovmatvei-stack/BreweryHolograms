@@ -1,0 +1,12 @@
+name: BreweryHolograms
+version: 1.0
+main: ru.breweryholograms.BreweryHolograms
+api-version: '1.21'
+depend: [BreweryX]
+authors: [Admin]
+description: Displays timers, distillation runs, and barrel aging above BreweryX blocks.
+
+commands:
+  bholo:
+    description: Reload BreweryHolograms configuration
+    permission: breweryholograms.admin
